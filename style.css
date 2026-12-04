@@ -190,8 +190,12 @@ section + section { border-top: 1px solid var(--line); }
 .pas .pas-tecka { color: var(--yellow); }
 
 /* ---------- O projektu: týmová fotka pod nadpisem ---------- */
-.tym-foto { margin: 2rem 0 0; }
-.tym-foto img { width: 100%; height: auto; border-bottom: 4px solid var(--red); }
+/* fotka se roztáhne na výšku textu vedle, sama výšku nepřidává */
+.grid-2.o-projektu { align-items: stretch; }
+.o-projektu .lead { margin-top: 0; }
+.o-projektu > div > :last-child { margin-bottom: 0; }
+.tym-foto { margin: 0; display: flex; flex-direction: column; }
+.tym-foto img { flex: 1 1 0; min-height: 220px; width: 100%; height: 0; object-fit: cover; border-bottom: 4px solid var(--red); }
 .tym-foto figcaption { margin-top: .6rem; font-size: .85rem; color: var(--muted); }
 
 /* ---------- mřížky ---------- */
@@ -395,6 +399,7 @@ footer img.logo { height: 52px; width: auto; }
 
 @media (max-width: 860px) {
   .grid-2 { grid-template-columns: 1fr; }
+  .tym-foto img { flex: none; height: auto; aspect-ratio: 4 / 3; }
   .facts { grid-template-columns: 1fr 1fr; }
   .foot-top { grid-template-columns: 1fr; gap: 2rem; }
 }

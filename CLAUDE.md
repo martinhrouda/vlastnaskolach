@@ -251,9 +251,12 @@ je ořez ruky s pracovním listem, v `vyjezdy/` jsou pracovní listy, kartičky
 na koberci a katedra. Do karuselu jen věci, které s workshopem souvisejí
 (výzdoba školy ke 17. listopadu byla odstraněna). Týmová fotka v sekci O projektu
 (`tym/tym-nachod.jpg`: Marek, Lena, Duy a Martin v Náchodě) žáky nemá,
-souhlas všech čtyř potvrzen 4. 12. 2026. `vyjezdy/nachod-lena-media.jpg` je Lena
+souhlas všech čtyř potvrzen 4. 12. 2026. Fotka se výškou roztahuje podle textu vedle
+(`object-fit: cover`), aby v sekci nevznikalo prázdné místo. `vyjezdy/nachod-lena-media.jpg` je Lena
 s kartičkami na koberci; ořez je záměrně pod úrovní pasu žáků (z originálu
-by šli poznat podle mikin), zůstaly jen nohy a boty. Pozor i na pracovní listy: bingo z Náchoda má ve
+by šli poznat podle mikin), zůstaly jen nohy a boty. `vyjezdy/frydek-pracovni-listy.jpg`
+je výřez z fotky celé řady žáků (originál ukazuje obličej, vlasy i svetry), zůstaly
+jen ruce, propiska, pracovní listy a džíny. Pozor i na pracovní listy: bingo z Náchoda má ve
 políčkách napsaná křestní jména žáků, proto na webu není.
 
 Až budou souhlasy, dá se to uvolnit. Nejjednodušší cesta: přidat do
