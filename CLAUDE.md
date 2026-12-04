@@ -129,7 +129,7 @@ v `assets/instagram/<kód příspěvku>.jpg` a vedou na příspěvek — web tak
 nic nenačítá z Instagramu a nepotřebuje cookie lištu. Výměna příspěvků
 je ruční: stáhnout obálku z profilu, uložit pod kódem z URL, upravit
 odkazy v sekci `#instagram`. Na web nedávat příspěvky, kde jsou vidět
-žáci, ani příspěvky o Akademii Díky, že můžem.
+obličeje žáků, ani příspěvky o Akademii Díky, že můžem.
 
 ## Podpořte nás
 
@@ -239,31 +239,29 @@ placený tarif nebo přesun jinam.
 
 ## Fotky žáků
 
-**Souhlasy se zveřejněním podobizny nemáme a mít nebudeme.** Z toho plyne
-tvrdé pravidlo: na web nesmí fotka, na které by šel kdokoli poznat.
+**Souhlasy se zveřejněním podobizny nemáme.** Pravidlo od 4. 12. 2026
+(rozhodnutí Martina, dřív bylo přísnější a fotky bez lidí působily divně):
 
-Nestačí, že není vidět obličej. Rozhoduje, jestli člověka pozná někdo,
-kdo ho zná — spolužák nebo rodič pozná mikinu, vlasy a místo v lavici.
-U fotky z konkrétní třídy, konkrétní školy a konkrétního dne to platí
-i pro záběry zezadu. Ty proto taky ne.
+- **Nesmí:** obličej žáka zepředu ani z profilu, ani částečně.
+- **Smí:** žáci zezadu, ruce, nohy, těla bez obličeje, skupina v pozadí
+  bez rozeznatelných tváří. Lektoři (tým) se souhlasem kdekoli.
+- **Nikdy:** jména žáků — bingo z Náchoda má v políčkách napsaná křestní
+  jména, proto na webu není.
+- Když někdo požádá o stažení fotky, stáhneme ji hned, bez diskuse.
 
-Projde jen detail bez člověka: ruce, pracovní list, materiály na stole,
-prázdná učebna. Použité fotky žáků nemají vůbec: `workshop/pracovni-list.jpg`
-je ořez ruky s pracovním listem, v `vyjezdy/` jsou pracovní listy, kartičky
-na koberci a katedra. Do karuselu jen věci, které s workshopem souvisejí
-(výzdoba školy ke 17. listopadu byla odstraněna). Týmová fotka v sekci O projektu
-(`tym/tym-nachod.jpg`: Marek, Lena, Duy a Martin v Náchodě) žáky nemá,
-souhlas všech čtyř potvrzen 4. 12. 2026. Fotka se výškou roztahuje podle textu vedle
-(`object-fit: cover`), aby v sekci nevznikalo prázdné místo. `vyjezdy/nachod-lena-media.jpg` je Lena
-s kartičkami na koberci; ořez je záměrně pod úrovní pasu žáků (z originálu
-by šli poznat podle mikin), zůstaly jen nohy a boty. `vyjezdy/frydek-pracovni-listy.jpg`
-je výřez z fotky celé řady žáků (originál ukazuje obličej, vlasy i svetry), zůstaly
-jen ruce, propiska, pracovní listy a džíny. `vyjezdy/lektori-media.jpg` je jen Martin a Marek do pasu; originál
-ukazuje kolem nich hlouček žáků s obličeji, ořez končí těsně před nimi. Pozor i na pracovní listy: bingo z Náchoda má ve
-políčkách napsaná křestní jména žáků, proto na webu není.
+Ořezy: `vyjezdy/frydek-pracovni-listy.jpg` je řada žáků s pracovními listy,
+z originálu IMG_2290 je odříznutý levý okraj s profily dvou dívek.
+`vyjezdy/lektori-media.jpg` je Martin a Marek, žáci jen zezadu; vpravo
+od Marka jsou v originálu chlapci z profilu, ořez končí před nimi.
+`vyjezdy/nachod-lena-media.jpg` je Lena s kartičkami, žáci jen nohy.
+Do karuselu jen věci, které s workshopem souvisejí (výzdoba školy
+ke 17. listopadu byla odstraněna). Týmová fotka v sekci O projektu
+(`tym/tym-nachod.jpg`: Marek, Lena, Duy a Martin v Náchodě), souhlas
+všech čtyř potvrzen 4. 12. 2026. Fotka se výškou roztahuje podle textu
+vedle (`object-fit: cover`), aby v sekci nevznikalo prázdné místo.
 
-Až budou souhlasy, dá se to uvolnit. Nejjednodušší cesta: přidat do
-domluvy se školou dotaz, jestli má od zákonných zástupců souhlas
+Až budou souhlasy, dá se uvolnit i zbytek. Nejjednodušší cesta: přidat
+do domluvy se školou dotaz, jestli má od zákonných zástupců souhlas
 s fotografováním pro propagaci, a odpověď si zaznamenat.
 
 ## Vztah k Akademii Díky, že můžem
