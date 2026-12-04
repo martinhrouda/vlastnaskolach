@@ -256,7 +256,8 @@ souhlas všech čtyř potvrzen 4. 12. 2026. Fotka se výškou roztahuje podle te
 s kartičkami na koberci; ořez je záměrně pod úrovní pasu žáků (z originálu
 by šli poznat podle mikin), zůstaly jen nohy a boty. `vyjezdy/frydek-pracovni-listy.jpg`
 je výřez z fotky celé řady žáků (originál ukazuje obličej, vlasy i svetry), zůstaly
-jen ruce, propiska, pracovní listy a džíny. Pozor i na pracovní listy: bingo z Náchoda má ve
+jen ruce, propiska, pracovní listy a džíny. `vyjezdy/lektori-media.jpg` je jen Martin a Marek do pasu; originál
+ukazuje kolem nich hlouček žáků s obličeji, ořez končí těsně před nimi. Pozor i na pracovní listy: bingo z Náchoda má ve
 políčkách napsaná křestní jména žáků, proto na webu není.
 
 Až budou souhlasy, dá se to uvolnit. Nejjednodušší cesta: přidat do
