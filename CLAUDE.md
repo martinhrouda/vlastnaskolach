@@ -248,8 +248,10 @@ i pro záběry zezadu. Ty proto taky ne.
 Projde jen detail bez člověka: ruce, pracovní list, materiály na stole,
 prázdná učebna. Použité fotky žáků nemají vůbec: `workshop/pracovni-list.jpg`
 je ořez ruky s pracovním listem, v `vyjezdy/` jsou pracovní listy, kartičky
-na koberci, katedra a výzdoba školy. Výjimkou je `vyjezdy/nachod-lektori.jpg`
-— lektoři, ne žáci. Pozor i na pracovní listy: bingo z Náchoda má ve
+na koberci a katedra. Do karuselu jen věci, které s workshopem souvisejí
+(výzdoba školy ke 17. listopadu byla odstraněna). Týmová fotka v sekci O projektu
+(`tym/tym-nachod.jpg`: Marek, Lena, Duy a Martin v Náchodě) žáky nemá,
+souhlas všech čtyř potvrzen 4. 12. 2026. Pozor i na pracovní listy: bingo z Náchoda má ve
 políčkách napsaná křestní jména žáků, proto na webu není.
 
 Až budou souhlasy, dá se to uvolnit. Nejjednodušší cesta: přidat do
