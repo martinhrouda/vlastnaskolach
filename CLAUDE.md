@@ -16,7 +16,7 @@ Hlavní účel webu: aby se škola mohla přihlásit o workshop.
 ## Struktura
 
 ```
-index.html    jednostránkovka (hero, témata, průběh, tým, přihláška)
+index.html    jednostránkovka (hero, témata, odezva, Instagram, tým, podpora, přihláška)
 gdpr.html     zásady ochrany osobních údajů
 hub.html      /hub: přidání interního hubu (Google Sites) na plochu telefonu,
               jinak přesměruje na Sites; ikony v assets/app/, hub.webmanifest;
@@ -60,8 +60,8 @@ prostoru. Žádné stíny, žádné gradienty, žádné zaoblené rohy kromě kr
 se takhle tvary nepoužívají, odstraněno 22. 9. 2026. Kruhy zůstávají jen
 tam, kde mají funkci (profilové fotky týmu).
 
-Web záměrně nemá fotky — použitelné fotografie z workshopů zatím neexistují.
-Až budou, patří do `assets/`.
+Fotky z výjezdů jsou v `assets/vyjezdy/` (karusel v sekci Odezva) a řídí se
+pravidly v části „Fotky žáků" níž.
 
 ## Co se nesmí rozbít
 
@@ -108,6 +108,33 @@ jak daleko je pruh při průchodu oknem, a podle toho nastaví `translate3d`.
 Posouvá se nejvýš o 38 % šířky stopy, takže zprava nikdy nedojde text —
 při změně počtu slov to ověř, stopa musí zůstat výrazně širší než okno.
 Respektuje `prefers-reduced-motion`; bez JS pruh jen stojí.
+
+## Karusely
+
+Témata, citace ze škol, fotky z výjezdů a Instagram jsou vodorovné stopy
+`.karusel-stopa` se scroll-snapem. Posouvají se prstem, kolečkem i klávesnicí
+i bez JS; skript na konci `index.html` jen přidá šipky `.karusel-sipky`
+a vypne je na krajích. Na telefonu (pod 620 px) jsou šipky schované.
+Karty v karuselech se záměrně neanimují (viz komentář ve skriptu animací).
+
+Sekce „Jak to probíhá" (průběh workshopu) byla 4. 12. 2026 odstraněna;
+praktické údaje (učebna, projektor, 20–60 žáků) jsou v úvodu témat.
+
+## Instagram
+
+Žádný widget ani embed od Instagramu. Obálky osmi příspěvků jsou stažené
+v `assets/instagram/<kód příspěvku>.jpg` a vedou na příspěvek — web tak
+nic nenačítá z Instagramu a nepotřebuje cookie lištu. Výměna příspěvků
+je ruční: stáhnout obálku z profilu, uložit pod kódem z URL, upravit
+odkazy v sekci `#instagram`. Na web nedávat příspěvky, kde jsou vidět
+žáci, ani příspěvky o Akademii Díky, že můžem.
+
+## Podpořte nás
+
+Sekce `#podporte` (žlutý pruh) a odkaz v menu i patičce. Tlačítko `#donio`
+zatím nikam nevede (`aria-disabled`). Až poběží sbírka na Donio (cíl
+50 000 Kč), doplnit `href`, smazat `aria-disabled` a text změnit na
+„Podpořit na Donio".
 
 ## Typografie textů
 
@@ -219,8 +246,11 @@ U fotky z konkrétní třídy, konkrétní školy a konkrétního dne to platí
 i pro záběry zezadu. Ty proto taky ne.
 
 Projde jen detail bez člověka: ruce, pracovní list, materiály na stole,
-prázdná učebna. Jediná použitá fotka (`assets/workshop/pracovni-list.jpg`)
-je ořez ruky s pracovním listem — hlava ani ramena na ní nejsou.
+prázdná učebna. Použité fotky žáků nemají vůbec: `workshop/pracovni-list.jpg`
+je ořez ruky s pracovním listem, v `vyjezdy/` jsou pracovní listy, kartičky
+na koberci, katedra a výzdoba školy. Výjimkou je `vyjezdy/nachod-lektori.jpg`
+— lektoři, ne žáci. Pozor i na pracovní listy: bingo z Náchoda má ve
+políčkách napsaná křestní jména žáků, proto na webu není.
 
 Až budou souhlasy, dá se to uvolnit. Nejjednodušší cesta: přidat do
 domluvy se školou dotaz, jestli má od zákonných zástupců souhlas

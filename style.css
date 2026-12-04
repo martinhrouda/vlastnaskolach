@@ -144,7 +144,7 @@ nav a:hover { color: var(--red); }
 
 /* ---------- sekce ---------- */
 
-section { padding: clamp(3.5rem, 8vw, 7rem) 0; }
+section { padding: clamp(2.75rem, 6vw, 4.75rem) 0; }
 
 section + section { border-top: 1px solid var(--line); }
 
@@ -190,53 +190,99 @@ section + section { border-top: 1px solid var(--line); }
 
 .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
 
-.topics { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin-top: 3rem; }
+/* ---------- karusely ---------- */
+/* Vodorovna stopa se scroll-snapem. Bez JS se posouva prstem, koleckem
+   i klavesnici (stopa ma tabindex); sipky pridava skript v index.html. */
+.karusel-hlava { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; }
+.karusel-hlava h2, .karusel-hlava h3 { margin-bottom: .5em; }
+.karusel-sipky { display: none; gap: .5rem; flex: 0 0 auto; margin-bottom: .9rem; }
+.js .karusel-sipky { display: flex; }
+.js .bez-posunu .karusel-sipky { visibility: hidden; }
+.karusel-sipky button {
+  width: 44px; height: 44px; padding: 0; cursor: pointer;
+  font: 600 1.2rem/1 var(--text);
+  background: transparent; color: var(--indigo); border: 2px solid var(--indigo);
+}
+.section-indigo .karusel-sipky button { color: #fff; border-color: #fff; }
+.karusel-sipky button:hover:not(:disabled) { background: var(--red); border-color: var(--red); color: #fff; }
+.karusel-sipky button:disabled { opacity: .3; cursor: default; }
+.karusel-stopa {
+  display: flex; gap: 1.25rem;
+  overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 1rem;
+  scrollbar-width: thin; scrollbar-color: var(--indigo) transparent;
+}
+.section-indigo .karusel-stopa { scrollbar-color: rgba(255,255,255,.45) transparent; }
+.karusel-stopa > * { flex: 0 0 auto; scroll-snap-align: start; }
+.karusel-stopa:focus-visible { outline: 2px solid var(--yellow); outline-offset: 4px; }
 
-.topic { border-top: 4px solid var(--red); padding-top: 1.2rem; }
+/* ---------- témata ---------- */
+.topics { margin-top: 2rem; }
+.topic {
+  width: clamp(250px, 28vw, 330px);
+  border-top: 4px solid var(--red);
+  padding: 1.3rem 1.4rem 1.5rem;
+}
 .topic .num { font-family: var(--display); font-size: .8rem; font-weight: 700; letter-spacing: .1em; color: var(--red); }
 .topic h3 { margin: .4rem 0 .5rem; }
 .topic p { margin: 0; font-size: .95rem; color: var(--muted); }
-
-.section-indigo .topic { border-top-color: var(--yellow); }
+.section-indigo .topic { border-top-color: var(--yellow); background: rgba(255,255,255,.07); }
 .section-indigo .topic .num { color: var(--yellow); }
 .section-indigo .topic p { color: rgba(255,255,255,.82); }
 
-/* ---------- průběh ---------- */
-
-.steps { counter-reset: s; margin-top: 2.5rem; display: grid; gap: 0; }
-.step { counter-increment: s; display: grid; grid-template-columns: 3.5rem 1fr; gap: 1.5rem; padding: 1.5rem 0; border-top: 1px solid var(--line); }
-.step:last-child { border-bottom: 1px solid var(--line); }
-.step::before {
-  content: counter(s, decimal-leading-zero);
-  font-family: var(--display); font-weight: 700; font-size: 1.5rem; color: var(--red);
-}
-.step h3 { margin-bottom: .3rem; }
-.step p { margin: 0; color: var(--muted); font-size: .96rem; }
-
 /* ---------- reference ---------- */
-
-.quote-big { margin: 0 0 1.5rem; padding: 0 0 0 1.4rem; border-left: 4px solid var(--yellow); }
-.quote-big p {
-  font-family: var(--display); font-weight: 600;
-  font-size: clamp(1.4rem, 2.6vw, 2rem); line-height: 1.2;
-  letter-spacing: -.01em; color: #fff; margin: 0 0 .8rem;
+.ref-cislo { display: flex; align-items: baseline; flex-wrap: wrap; gap: .4rem 1rem; margin: 0 0 1.75rem; max-width: 60ch; }
+.ref-cislo b { font-family: var(--display); font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1; color: var(--yellow); letter-spacing: -.02em; }
+.ref-cislo span { color: rgba(255,255,255,.85); flex: 1 1 22ch; }
+.citace {
+  width: clamp(250px, 30vw, 350px); margin: 0;
+  border-top: 4px solid var(--yellow); padding-top: 1.1rem;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 1rem;
 }
-.quote-big cite { font-style: normal; font-size: .9rem; color: var(--yellow); }
+.citace p {
+  margin: 0; font-family: var(--display); font-weight: 600;
+  font-size: 1.15rem; line-height: 1.35; letter-spacing: -.01em; color: #fff;
+}
+.citace cite { font-style: normal; font-size: .84rem; line-height: 1.45; color: var(--yellow); }
+.section-indigo .citace cite a { color: var(--yellow); }
+.karusel-fotky { margin-top: 2.5rem; }
+.fotka { margin: 0; }
+.fotka img { height: clamp(240px, 30vw, 340px); width: auto; max-width: none; }
+/* popisek se zalamuje na sirku fotky, ne naopak */
+.fotka figcaption { width: 0; min-width: 100%; margin-top: .6rem; font-size: .84rem; line-height: 1.45; color: rgba(255,255,255,.72); }
 
-.foto { margin: 0; }
-.foto img { width: 100%; height: auto; }
-.foto figcaption { margin-top: .8rem; font-size: .85rem; line-height: 1.5; color: rgba(255,255,255,.7); }
+/* ---------- instagram ---------- */
+/* Obalky jsou stazene k nam do assets/instagram, web proto nenacita nic
+   z Instagramu a nepotrebuje kvuli nemu souhlas s cookies. */
+.ig { position: relative; display: block; width: clamp(170px, 19vw, 220px); background: var(--indigo); }
+.ig img { width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; transition: opacity .2s; }
+.ig:hover img, .ig:focus-visible img { opacity: .82; }
+.ig span {
+  position: absolute; left: 0; bottom: 0;
+  background: var(--red); color: #fff;
+  font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+  padding: .3rem .6rem;
+}
 
-.quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; margin-top: 3.5rem; }
-.quote { border-top: 4px solid var(--yellow); padding-top: 1.2rem; }
-.quote p { margin: 0; font-size: .98rem; color: rgba(255,255,255,.9); }
-.quotes-note { margin: 1.2rem 0 0; font-size: .82rem; color: rgba(255,255,255,.6); }
+/* ---------- podpořte nás ---------- */
+.podpora { background: var(--yellow); border-top: none; padding: clamp(2.25rem, 5vw, 3.5rem) 0; }
+.podpora-obsah { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; flex-wrap: wrap; }
+.podpora-obsah > div { max-width: 60ch; }
+.podpora .kicker { color: var(--indigo); margin-bottom: .6rem; }
+.podpora h2 { margin-bottom: .35em; }
+.podpora p { margin: 0; color: var(--indigo); }
+.podpora .btn { background: var(--indigo); border-color: var(--indigo); }
+.podpora .btn:hover { background: var(--red); border-color: var(--red); }
+/* dokud sbirka nebezi, tlacitko nikam nevede */
+.podpora .btn[aria-disabled="true"] { background: transparent; color: var(--indigo); cursor: default; }
 
 /* ---------- tým ---------- */
 
 .team { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1.75rem; margin-top: 2.5rem; }
 .member b { font-family: var(--display); font-size: 1.05rem; color: var(--indigo); display: block; }
-.member span { font-size: .9rem; color: var(--muted); }
+.member span { font-size: .9rem; color: var(--muted); display: block; }
+.member .mail { display: inline-block; margin-top: .35rem; font-size: .85rem; }
 
 /* kolecko s fotkou; dokud fotka neni, jsou v nem inicialy */
 .avatar {
@@ -309,8 +355,6 @@ footer img.logo { height: 52px; width: auto; }
    Hero se zamerne neanimuje, at se nezdrzuje prvni vykresleni. */
 
 .js-anim .fact,
-.js-anim .topic,
-.js-anim .step,
 .js-anim .member {
   opacity: 0;
   transform: translateY(18px);
@@ -319,8 +363,6 @@ footer img.logo { height: 52px; width: auto; }
 }
 
 .js-anim .fact.is-in,
-.js-anim .topic.is-in,
-.js-anim .step.is-in,
 .js-anim .member.is-in {
   opacity: 1;
   transform: none;
@@ -335,7 +377,7 @@ footer img.logo { height: 52px; width: auto; }
 .js-anim .member.is-in .avatar { transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
-  .js-anim .fact, .js-anim .topic, .js-anim .step, .js-anim .member,
+  .js-anim .fact, .js-anim .member,
   .js-anim .member .avatar {
     opacity: 1; transform: none; transition: none;
   }
@@ -400,6 +442,8 @@ footer img.logo { height: 52px; width: auto; }
   }
   .js .nav-links a:hover, .js .nav-links a:focus-visible { color: var(--yellow); }
 
+  /* na telefonu se karusely posouvaji prstem; sipky by jen ubraly misto nadpisu */
+  .js .karusel-sipky { display: none; }
   .team { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
   .avatar { max-width: 104px; }
   .avatar .initials { font-size: 1.3rem; }

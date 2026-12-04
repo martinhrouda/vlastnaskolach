@@ -47,9 +47,9 @@ if (window.IntersectionObserver &&
       <div class="nav-links" id="menu">
         <a href="#o-projektu">O&nbsp;projektu</a>
         <a href="#temata">Témata</a>
-        <a href="#workshop">Workshop</a>
         <a href="#reference">Odezva</a>
         <a href="#tym">Tým</a>
+        <a href="#podporte">Podpořte nás</a>
       </div>
       <a href="#prihlaska" class="btn">Chci workshop</a>
     </nav>
@@ -106,84 +106,41 @@ if (window.IntersectionObserver &&
 <section id="temata" class="section-indigo">
   <div class="wrap">
     <p class="kicker">Tematické okruhy</p>
-    <h2>Pět témat, ze kterých si vyberete</h2>
-    <p class="lead" style="max-width:60ch">Program se přizpůsobuje aktuálnímu dění – volbám, výročím, tomu, co zrovna hýbe médii. Vyberete si jeden okruh, kterému se budeme věnovat do hloubky.</p>
+    <div class="karusel">
+      <div class="karusel-hlava">
+        <h2>Pět témat, ze kterých si vyberete</h2>
+        <div class="karusel-sipky">
+        <button type="button" class="karusel-zpet" aria-label="Předchozí">&larr;</button>
+        <button type="button" class="karusel-dal" aria-label="Další">&rarr;</button>
+      </div>
+      </div>
+      <p class="lead" style="max-width:62ch">Vyberete jeden okruh, kterému se věnujeme do hloubky, a&nbsp;program přizpůsobíme aktuálnímu dění. Přijedeme k&nbsp;vám do školy, stačí běžná učebna s&nbsp;projektorem a&nbsp;skupina 20&nbsp;až&nbsp;60&nbsp;žáků.</p>
 
-    <div class="topics">
-      <div class="topic">
-        <div class="num">01</div>
-        <h3>Společná identita a&nbsp;hodnoty</h3>
-        <p>Co nás jako společnost spojuje. Tradice, historické momenty jednoty i&nbsp;kulturní prvky, které propojují generace a&nbsp;regiony – humor, hudba, sport.</p>
-      </div>
-      <div class="topic">
-        <div class="num">02</div>
-        <h3>Česko ve světě a&nbsp;v&nbsp;Evropě</h3>
-        <p>Role České republiky v&nbsp;Evropě i&nbsp;ve světě. Členství v&nbsp;EU, fungování mezinárodních organizací a&nbsp;globální výzvy, které se nás týkají.</p>
-      </div>
-      <div class="topic">
-        <div class="num">03</div>
-        <h3>Občanská angažovanost</h3>
-        <p>Co znamená být aktivním občanem a&nbsp;jak lze přispět ke zlepšení svého okolí – od školního parlamentu po komunitní projekty. Žáci si nanečisto zkusí vlastní projekt.</p>
-      </div>
-      <div class="topic">
-        <div class="num">04</div>
-        <h3>Média a&nbsp;kritické myšlení</h3>
-        <p>Jak rozlišit pravdivé informace od dezinformací, jak fungují média v&nbsp;demokracii a&nbsp;jak vést respektující diskusi i&nbsp;při rozdílných názorech.</p>
-      </div>
-      <div class="topic">
-        <div class="num">05</div>
-        <h3>Životní prostředí a&nbsp;Česko</h3>
-        <p>Jak světové ekologické výzvy dopadají na život v&nbsp;České republice a&nbsp;proč mají smysl i&nbsp;malé změny v&nbsp;každodenním chování.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- WORKSHOP -->
-<section id="workshop">
-  <div class="wrap grid-2">
-    <div>
-      <p class="kicker">Jak to probíhá</p>
-      <h2>Tři hodiny, ve kterých se mluví hlavně o&nbsp;nich</h2>
-      <p style="color:var(--muted)">Přijedeme k&nbsp;vám do školy. Stačí běžná učebna, ideálně s&nbsp;možností promítat. Skupina může mít 20&nbsp;až&nbsp;60&nbsp;žáků, z&nbsp;jednoho i&nbsp;z&nbsp;obou ročníků.</p>
-    </div>
-    <div>
-      <div class="steps">
-        <div class="step">
-          <div>
-            <h3>Představení a&nbsp;rozehřátí</h3>
-            <p>Krátce o&nbsp;nás a&nbsp;o&nbsp;tom, proč to děláme. Anonymní hlasování na otázku, jestli si žáci myslí, že jejich názor může něco změnit.</p>
-          </div>
+      <div class="karusel-stopa topics" tabindex="0" role="region" aria-label="Témata workshopů">
+        <div class="topic">
+          <div class="num">01</div>
+          <h3>Společná identita a&nbsp;hodnoty</h3>
+          <p>Co nás jako společnost spojuje. Tradice, historické momenty jednoty i&nbsp;kulturní prvky, které propojují generace a&nbsp;regiony – humor, hudba, sport.</p>
         </div>
-        <div class="step">
-          <div>
-            <h3>Seznámení s&nbsp;tématem</h3>
-            <p>Konkrétní příběh z&nbsp;praxe, kdy se něco podařilo změnit společnou participací. Pak sbíráme, co trápí žáky – ve škole, ve městě.</p>
-          </div>
+        <div class="topic">
+          <div class="num">02</div>
+          <h3>Česko ve světě a&nbsp;v&nbsp;Evropě</h3>
+          <p>Role České republiky v&nbsp;Evropě i&nbsp;ve světě. Členství v&nbsp;EU, fungování mezinárodních organizací a&nbsp;globální výzvy, které se nás týkají.</p>
         </div>
-        <div class="step">
-          <div>
-            <h3>Vlastní projekt nanečisto</h3>
-            <p>Ve skupinách žáci vymýšlejí malý projekt, který by něco zlepšil, a&nbsp;představují ho ostatním. Pracují s&nbsp;pracovním listem: co, proč, kdo a&nbsp;jak.</p>
-          </div>
+        <div class="topic">
+          <div class="num">03</div>
+          <h3>Občanská angažovanost</h3>
+          <p>Co znamená být aktivním občanem a&nbsp;jak lze přispět ke zlepšení svého okolí – od školního parlamentu po komunitní projekty. Žáci si nanečisto zkusí vlastní projekt.</p>
         </div>
-        <div class="step">
-          <div>
-            <h3>Přednáška a&nbsp;diskuse</h3>
-            <p>Pohled do minulosti – proč angažovanost fungovala a&nbsp;proč ne. Sametová revoluce, normalizace, ekologická hnutí.</p>
-          </div>
+        <div class="topic">
+          <div class="num">04</div>
+          <h3>Média a&nbsp;kritické myšlení</h3>
+          <p>Jak rozlišit pravdivé informace od dezinformací, jak fungují média v&nbsp;demokracii a&nbsp;jak vést respektující diskusi i&nbsp;při rozdílných názorech.</p>
         </div>
-        <div class="step">
-          <div>
-            <h3>Kde se dá zapojit</h3>
-            <p>Konkrétní tipy pro jejich věk: výměny mládeže, DofE, školní parlamenty, dobrovolnictví, Erasmus. Věci, o&nbsp;kterých většina z&nbsp;nich nikdy neslyšela.</p>
-          </div>
-        </div>
-        <div class="step">
-          <div>
-            <h3>Reflexe a&nbsp;zpětná vazba</h3>
-            <p>Shrnutí a&nbsp;dotazník. Zpětnou vazbu od žáků i&nbsp;pedagogů používáme k&nbsp;úpravám programu.</p>
-          </div>
+        <div class="topic">
+          <div class="num">05</div>
+          <h3>Životní prostředí a&nbsp;Česko</h3>
+          <p>Jak světové ekologické výzvy dopadají na život v&nbsp;České republice a&nbsp;proč mají smysl i&nbsp;malé změny v&nbsp;každodenním chování.</p>
         </div>
       </div>
     </div>
@@ -194,30 +151,137 @@ if (window.IntersectionObserver &&
 <section id="reference" class="section-indigo">
   <div class="wrap">
     <p class="kicker">Odezva ze škol</p>
-    <h2>Co říkali na první škole</h2>
-
-    <div class="grid-2" style="margin-top:2.5rem">
-      <div>
-        <blockquote class="quote-big">
-          <p>Dle našich žáků byl program zajímavý, bombastický.</p>
+    <div class="karusel">
+      <div class="karusel-hlava">
+        <h2>Co o&nbsp;nás říkají na školách</h2>
+        <div class="karusel-sipky">
+        <button type="button" class="karusel-zpet" aria-label="Předchozí">&larr;</button>
+        <button type="button" class="karusel-dal" aria-label="Další">&rarr;</button>
+      </div>
+      </div>
+      <p class="ref-cislo"><b>18&nbsp;z&nbsp;18</b><span>žáků ze Žulové a&nbsp;Náchoda, kteří vyplnili anonymní dotazník, by workshop doporučilo dalším třídám.</span></p>
+      <div class="karusel-stopa citace-stopa" tabindex="0" role="region" aria-label="Citace ze škol">
+        <blockquote class="citace">
+          <p>„Bylo to krásné, ale nebylo toho dost!“</p>
+          <cite><a href="https://www.gymnachod.cz/aktuality/akce-skolniho-parlamentu/">Jiráskovo gymnázium Náchod</a>, článek školního parlamentu</cite>
+        </blockquote>
+        <blockquote class="citace">
+          <p>„Dle našich žáků byl program zajímavý, bombastický.“</p>
           <cite>ZŠ Žulová, z&nbsp;článku na webu školy</cite>
         </blockquote>
-        <p style="color:rgba(255,255,255,.82);max-width:44ch">Po workshopu vyplnilo devět žáků anonymní dotazník. Všichni odpověděli, že by workshop doporučili dalším třídám.</p>
+        <blockquote class="citace">
+          <p>„Že můj názor taky něco znamená.“</p>
+          <cite>Žák z&nbsp;Náchoda na otázku, co si z&nbsp;workshopu odnáší</cite>
+        </blockquote>
+        <blockquote class="citace">
+          <p>„Účastníkům se líbil přístup lektorů a&nbsp;jejich věková blízkost.“</p>
+          <cite><a href="https://www.gymnachod.cz/aktuality/akce-skolniho-parlamentu/">Jiráskovo gymnázium Náchod</a>, článek školního parlamentu</cite>
+        </blockquote>
+        <blockquote class="citace">
+          <p>„Byla jsem ráda, že mi to pomohlo se nasměrovat a&nbsp;urovnat si myšlenky.“</p>
+          <cite>Žákyně, ZŠ Žulová, anonymní dotazník</cite>
+        </blockquote>
+        <blockquote class="citace">
+          <p>„Workshop byl skvělý a&nbsp;zábavný, nic bych neměnila.“</p>
+          <cite>Žákyně, Jiráskovo gymnázium Náchod, anonymní dotazník</cite>
+        </blockquote>
+        <blockquote class="citace">
+          <p>„Nejlepší byl ten konec – ty zkušenosti a&nbsp;dozvědět se o&nbsp;zajímavém životě jiných lidí.“</p>
+          <cite>ZŠ Žulová, anonymní dotazník</cite>
+        </blockquote>
+        <blockquote class="citace">
+          <p>„Byli jste úžasní a&nbsp;doufám, že se ještě někdy uvidíme.“</p>
+          <cite>Žákyně, Jiráskovo gymnázium Náchod, anonymní dotazník</cite>
+        </blockquote>
       </div>
-      <div>
-        <figure class="foto">
+    </div>
+
+    <div class="karusel karusel-fotky">
+      <div class="karusel-hlava">
+        <h3>Z&nbsp;výjezdů</h3>
+        <div class="karusel-sipky">
+        <button type="button" class="karusel-zpet" aria-label="Předchozí">&larr;</button>
+        <button type="button" class="karusel-dal" aria-label="Další">&rarr;</button>
+      </div>
+      </div>
+      <div class="karusel-stopa" tabindex="0" role="region" aria-label="Fotky z výjezdů">
+        <figure class="fotka">
+          <img src="assets/vyjezdy/nachod-lektori.jpg" alt="Čtyři lektoři Vlasti na školách před promítacím plátnem s logem" width="800" height="450" loading="lazy">
+          <figcaption>Lektoři na Jiráskově gymnáziu v&nbsp;Náchodě</figcaption>
+        </figure>
+        <figure class="fotka">
+          <img src="assets/vyjezdy/nachod-media.jpg" alt="Obrázky a kartičky s pojmy rozložené na koberci kolem papíru s nápisem Veřejnoprávní" width="512" height="640" loading="lazy">
+          <figcaption>Veřejnoprávní, nebo soukromé? Třídění médií v&nbsp;Náchodě</figcaption>
+        </figure>
+        <figure class="fotka">
           <img src="assets/workshop/pracovni-list.jpg" alt="Ruce žáka píšícího na pracovní list" width="1000" height="866" loading="lazy">
-          <figcaption>Pracovní list ze Žulové. Skupina si za téma svého projektu vybrala hlučnost ve třídě.</figcaption>
+          <figcaption>Žulová: skupina si za téma projektu vybrala hlučnost ve třídě</figcaption>
+        </figure>
+        <figure class="fotka">
+          <img src="assets/vyjezdy/frydek-mikrofon.jpg" alt="Notebook, mikrofon s logem Vlasti a leták s QR kódem na katedře" width="512" height="640" loading="lazy">
+          <figcaption>Připraveno na workshop v&nbsp;Gymnáziu Petra Bezruče</figcaption>
+        </figure>
+        <figure class="fotka">
+          <img src="assets/vyjezdy/nachod-pracovni-listy.jpg" alt="Vyplněné pracovní listy Vlasti na školách na koberci" width="512" height="640" loading="lazy">
+          <figcaption>Pracovní listy z&nbsp;Náchoda</figcaption>
+        </figure>
+        <figure class="fotka">
+          <img src="assets/vyjezdy/frydek-17-listopad.jpg" alt="Transparent Chceme vládu s vyšším IQ a balonky v barvách trikolóry na schodišti školy" width="512" height="640" loading="lazy">
+          <figcaption>Výzdoba ke 17.&nbsp;listopadu ve Frýdku-Místku</figcaption>
         </figure>
       </div>
     </div>
+  </div>
+</section>
 
-    <div class="quotes">
-      <div class="quote"><p>Byla jsem ráda, že mi to pomohlo se nasměrovat a&nbsp;urovnat si myšlenky.</p></div>
-      <div class="quote"><p>Byla to zábava a&nbsp;bylo to dost motivační.</p></div>
-      <div class="quote"><p>Nejlepší byl ten konec — ty zkušenosti a&nbsp;dozvědět se o&nbsp;zajímavém životě jiných lidí.</p></div>
+<!-- INSTAGRAM -->
+<section id="instagram">
+  <div class="wrap">
+    <p class="kicker">Instagram</p>
+    <div class="karusel">
+      <div class="karusel-hlava">
+        <h2>Z&nbsp;cest po školách</h2>
+        <div class="karusel-sipky">
+        <button type="button" class="karusel-zpet" aria-label="Předchozí">&larr;</button>
+        <button type="button" class="karusel-dal" aria-label="Další">&rarr;</button>
+      </div>
+      </div>
+      <div class="karusel-stopa" tabindex="0" role="region" aria-label="Příspěvky z Instagramu">
+        <a class="ig" href="https://www.instagram.com/reel/Df4NGzcx4gn/">
+          <img src="assets/instagram/Df4NGzcx4gn.jpg" alt="Lektoři v červených čepicích na ulici" width="360" height="640" loading="lazy">
+          <span>Reel</span>
+        </a>
+        <a class="ig" href="https://www.instagram.com/reel/DfuJjDNx37A/">
+          <img src="assets/instagram/DfuJjDNx37A.jpg" alt="Lektorka s mikrofonem: Gymnázium Petra Bezruče" width="360" height="640" loading="lazy">
+          <span>Reel</span>
+        </a>
+        <a class="ig" href="https://www.instagram.com/reel/Dfrm_b4Ms32/">
+          <img src="assets/instagram/Dfrm_b4Ms32.jpg" alt="Ten pocit, když nabouráváš stereotypy o mladých" width="360" height="640" loading="lazy">
+          <span>Reel</span>
+        </a>
+        <a class="ig" href="https://www.instagram.com/reel/Dfmcu86M7dA/">
+          <img src="assets/instagram/Dfmcu86M7dA.jpg" alt="Lektor s mikrofonem: Jiráskovo gymnázium Náchod 2.0" width="360" height="640" loading="lazy">
+          <span>Reel</span>
+        </a>
+        <a class="ig" href="https://www.instagram.com/reel/Dfk9Ro0RVDA/">
+          <img src="assets/instagram/Dfk9Ro0RVDA.jpg" alt="Lektorka s mikrofonem: Jiráskovo gymnázium Náchod" width="360" height="640" loading="lazy">
+          <span>Reel</span>
+        </a>
+        <a class="ig" href="https://www.instagram.com/p/Dde98XPEWWr/">
+          <img src="assets/instagram/Dde98XPEWWr.jpg" alt="Vlast na školách hatchery: videohovor týmu" width="360" height="640" loading="lazy">
+          <span>Příspěvek</span>
+        </a>
+        <a class="ig" href="https://www.instagram.com/p/Dc3QvNODa1i/">
+          <img src="assets/instagram/Dc3QvNODa1i.jpg" alt="Všichni teď chtějí dospělá rozhodnutí. Končíš základku? A co dál?" width="360" height="640" loading="lazy">
+          <span>Příspěvek</span>
+        </a>
+        <a class="ig" href="https://www.instagram.com/p/DcBS19_Ebfo/">
+          <img src="assets/instagram/DcBS19_Ebfo.jpg" alt="Vizuální identita Vlasti na školách: barvy" width="360" height="640" loading="lazy">
+          <span>Příspěvek</span>
+        </a>
+      </div>
     </div>
-    <p class="quotes-note">Z&nbsp;anonymního dotazníku pro žáky.</p>
+    <p style="margin:1.5rem 0 0"><a href="https://www.instagram.com/vlastnaskolach/" class="btn btn-ghost">Sledovat @vlastnaskolach</a></p>
   </div>
 </section>
 
@@ -230,25 +294,39 @@ if (window.IntersectionObserver &&
     <div class="team">
       <div class="member">
         <div class="avatar"><img src="assets/tym/martin.jpg" alt="" width="600" height="600" loading="lazy"></div>
-        <b>Martin Hrouda</b><span>Vedení projektu, finance</span>
+        <b>Martin Hrouda</b><span>Vedení projektu, finance</span><a class="mail" href="mailto:martin@vlastnaskolach.cz">martin@<wbr>vlastnaskolach.cz</a>
       </div>
       <div class="member">
         <div class="avatar"><img src="assets/tym/marek.jpg" alt="" width="600" height="600" loading="lazy"></div>
-        <b>Marek Rehwald</b><span>Metodika, lektoři, školy</span>
+        <b>Marek Rehwald</b><span>Metodika, lektoři, školy</span><a class="mail" href="mailto:marek@vlastnaskolach.cz">marek@<wbr>vlastnaskolach.cz</a>
       </div>
       <div class="member">
         <div class="avatar"><img src="assets/tym/michaela.jpg" alt="" width="600" height="600" loading="lazy"></div>
-        <b>Michaela Jahnová</b><span>Realizace workshopů, evaluace</span>
+        <b>Michaela Jahnová</b><span>Realizace workshopů, evaluace</span><a class="mail" href="mailto:michaela@vlastnaskolach.cz">michaela@<wbr>vlastnaskolach.cz</a>
       </div>
       <div class="member">
         <div class="avatar"><img src="assets/tym/lena.jpg" alt="" width="600" height="600" loading="lazy"></div>
-        <b>Lena Šimková</b><span>Komunikace a&nbsp;kreativní práce</span>
+        <b>Lena Katarzyna Šimková</b><span>Komunikace a&nbsp;kreativní práce</span><a class="mail" href="mailto:lena@vlastnaskolach.cz">lena@<wbr>vlastnaskolach.cz</a>
       </div>
       <div class="member">
         <div class="avatar"><img src="assets/tym/duy.jpg" alt="" width="600" height="600" loading="lazy"></div>
-        <b>Duy Nguyen</b><span>Grafika a&nbsp;sociální sítě</span>
+        <b>Duc Duy Nguyen</b><span>Grafika a&nbsp;sociální sítě</span><a class="mail" href="mailto:duy@vlastnaskolach.cz">duy@<wbr>vlastnaskolach.cz</a>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- PODPOŘTE NÁS -->
+<section id="podporte" class="podpora">
+  <div class="wrap podpora-obsah">
+    <div>
+      <p class="kicker">Podpořte nás</p>
+      <h2>Pomozte nám dojet do dalších škol</h2>
+      <p>Pro školy jsou workshopy zdarma. Chystáme sbírku na Donio s&nbsp;cílem 50&nbsp;000&nbsp;Kč, abychom mohli jezdit za dalšími žáky.</p>
+    </div>
+    <!-- Az bude sbirka na Doniu spustena: doplnit href, smazat aria-disabled
+         a text tlacitka zmenit na „Podpořit na Donio“. -->
+    <a class="btn" id="donio" aria-disabled="true">Sbírku spouštíme brzy</a>
   </div>
 </section>
 
@@ -259,7 +337,7 @@ if (window.IntersectionObserver &&
       <p class="kicker">Přihláška</p>
       <h2>Chcete workshop u&nbsp;vás ve škole?</h2>
       <p class="lead" style="max-width:46ch">Napište nám a&nbsp;domluvíme termín. Workshop je pro školu i&nbsp;pro žáky zdarma – hradí ho evropský grant.</p>
-      <p style="color:rgba(255,255,255,.8);font-size:.95rem">Nebo nám rovnou napište na <a href="mailto:info@vlastnaskolach.cz">info@vlastnaskolach.cz</a>.</p>
+      <p style="color:rgba(255,255,255,.8);font-size:.95rem">Nebo nám rovnou napište na <a href="mailto:info@vlastnaskolach.cz">info@<wbr>vlastnaskolach.cz</a>.</p>
     </div>
 
     <div>
@@ -315,7 +393,7 @@ if (window.IntersectionObserver &&
 
         <div><button type="submit" class="btn" style="border:none;cursor:pointer">Odeslat přihlášku</button></div>
         <p class="form-note" style="color:rgba(255,255,255,.7)">Ozveme se do několika dnů.</p>
-        <p class="form-error" id="form-error" hidden>Odeslání se nepodařilo. Zkuste to prosím znovu, nebo nám napište přímo na <a href="mailto:info@vlastnaskolach.cz">info@vlastnaskolach.cz</a>.</p>
+        <p class="form-error" id="form-error" hidden>Odeslání se nepodařilo. Zkuste to prosím znovu, nebo nám napište přímo na <a href="mailto:info@vlastnaskolach.cz">info@<wbr>vlastnaskolach.cz</a>.</p>
       </form>
 
       <div class="form-done" id="prihlaska-done" hidden>
@@ -338,7 +416,7 @@ if (window.IntersectionObserver &&
       <div>
         <h4>Kontakt</h4>
         <ul>
-          <li><a href="mailto:info@vlastnaskolach.cz">info@vlastnaskolach.cz</a></li>
+          <li><a href="mailto:info@vlastnaskolach.cz">info@<wbr>vlastnaskolach.cz</a></li>
           <li><a href="https://instagram.com/vlastnaskolach">Instagram</a></li>
         </ul>
       </div>
@@ -347,6 +425,7 @@ if (window.IntersectionObserver &&
         <ul>
           <li><a href="#o-projektu">O&nbsp;projektu</a></li>
           <li><a href="#prihlaska">Přihláška pro školy</a></li>
+          <li><a href="#podporte">Podpořte nás</a></li>
           <li><a href="gdpr.html">Ochrana osobních údajů</a></li>
         </ul>
       </div>
@@ -387,6 +466,44 @@ if (window.IntersectionObserver &&
   }, { passive: true });
   addEventListener('resize', posun);
   posun();
+})();
+</script>
+
+<script>
+(function () {
+  // Karusely: bez JS jde stopa posouvat prstem, koleckem nebo klavesnici;
+  // skript jen pridava sipky a vypina je na krajich stopy.
+  var plynule = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+  Array.prototype.forEach.call(document.querySelectorAll('.karusel'), function (k) {
+    var stopa = k.querySelector('.karusel-stopa');
+    var zpet = k.querySelector('.karusel-zpet');
+    var dal = k.querySelector('.karusel-dal');
+    if (!stopa || !zpet || !dal) return;
+
+    function krok() {
+      var karta = stopa.firstElementChild;
+      var mezera = parseFloat(getComputedStyle(stopa).columnGap) || 0;
+      var sirka = karta ? karta.getBoundingClientRect().width + mezera : stopa.clientWidth;
+      // posun o tolik celych karet, kolik se jich vejde, aspon o jednu
+      return Math.max(1, Math.floor(stopa.clientWidth / sirka)) * sirka;
+    }
+    function stav() {
+      var max = stopa.scrollWidth - stopa.clientWidth;
+      zpet.disabled = stopa.scrollLeft < 4;
+      dal.disabled = stopa.scrollLeft > max - 4;
+      // kdyz se vse vejde, sipky nemaji smysl
+      k.classList.toggle('bez-posunu', max < 4);
+    }
+    zpet.addEventListener('click', function () { stopa.scrollBy({ left: -krok(), behavior: plynule }); });
+    dal.addEventListener('click', function () { stopa.scrollBy({ left: krok(), behavior: plynule }); });
+    var ceka = false;
+    stopa.addEventListener('scroll', function () {
+      if (!ceka) { ceka = true; requestAnimationFrame(function () { ceka = false; stav(); }); }
+    }, { passive: true });
+    addEventListener('resize', stav);
+    addEventListener('load', stav);
+    stav();
+  });
 })();
 </script>
 
@@ -438,8 +555,9 @@ if (window.IntersectionObserver &&
   function vzdatSe() { root.classList.remove('js-anim'); }
 
   try {
-    var groups = ['.facts .fact', '.topics .topic', '.steps .step',
-                  '.quotes .quote', '.team .member'];
+    // karty v karuselech se neanimuji: ve vodorovne stope by se
+    // ty mimo vyrez odkryly az po posunuti a do te doby zely prazdnotou
+    var groups = ['.facts .fact', '.team .member'];
     var observerOdpovedel = false;
     var io = new IntersectionObserver(function (entries) {
       observerOdpovedel = true;             // staci, ze se ozval — protnuti neresime
