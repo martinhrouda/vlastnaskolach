@@ -61,7 +61,9 @@ se takhle tvary nepoužívají, odstraněno 22. 9. 2026. Kruhy zůstávají jen
 tam, kde mají funkci (profilové fotky týmu).
 
 Fotky z výjezdů jsou v `assets/vyjezdy/` (karusel v sekci Odezva) a řídí se
-pravidly v části „Fotky žáků" níž.
+pravidly v části „Fotky žáků" níž. Popisek mají jen fotky, kde něco
+říká (kdo, co se dělo); u pracovních listů a podobných detailů ne,
+popisek ke každé fotce působí roboticky.
 
 ## Co se nesmí rozbít
 
