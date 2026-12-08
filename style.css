@@ -244,9 +244,6 @@ section + section { border-top: 1px solid var(--line); }
 .section-indigo .topic p { color: rgba(255,255,255,.82); }
 
 /* ---------- reference ---------- */
-.ref-cislo { display: flex; align-items: baseline; flex-wrap: wrap; gap: .4rem 1rem; margin: 0 0 1.75rem; max-width: 60ch; }
-.ref-cislo b { font-family: var(--display); font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1; color: var(--yellow); letter-spacing: -.02em; }
-.ref-cislo span { color: rgba(255,255,255,.85); flex: 1 1 22ch; }
 .citace {
   width: clamp(250px, 30vw, 350px); margin: 0;
   border-top: 4px solid var(--yellow); padding-top: 1.1rem;
