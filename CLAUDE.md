@@ -220,8 +220,9 @@ a ředitele, kteří web čtou mezi hodinami.
 Řazeno podle toho, co nejvíc pomůže přihláškám škol.
 
 **Reference a fotky z workshopů.** Sekce „Odezva ze škol" v `index.html`
-stojí na pilotu na ZŠ Žulová: citace z článku školy a tři citace
-z anonymního dotazníku od 9 žáků. Sbírat další — jedna škola je málo.
+má citace ze Žulové, Náchoda a Frýdku-Místku (článek školy a anonymní
+dotazníky, odpovědi jsou v tabulce Vyjezdy, list „Feedbacky vše“).
+Citace z dotazníků se opisují s doplněnou diakritikou, jinak beze změn.
 
 **Dohledatelnost.** Chybí `sitemap.xml`, `robots.txt` a strukturovaná data
 (JSON-LD, typ EducationalOrganization). Učitel hledající „workshop občanská
